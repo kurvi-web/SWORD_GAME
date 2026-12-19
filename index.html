@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sword Duel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="top-bar">
+      <div>
+        <p class="eyebrow">LOCAL TWO-PLAYER GAME</p>
+        <h1>Sword Duel</h1>
+      </div>
+      <button id="restartButton" type="button">Restart</button>
+    </header>
+
+    <section class="game-panel" aria-label="Sword Duel game">
+      <canvas id="gameCanvas" width="1000" height="560">
+        Your browser does not support HTML canvas.
+      </canvas>
+    </section>
+
+    <section class="instructions">
+      <div>
+        <h2>Player 1</h2>
+        <p>Move: A / D · Jump: W · Attack: F · Block: S</p>
+      </div>
+      <div>
+        <h2>Player 2</h2>
+        <p>Move: ← / → · Jump: ↑ · Attack: Enter · Block: ↓</p>
+      </div>
+    </section>
+
+    <p class="tip">Har player ke paas 3 lives hain. Opponent ko hit karein aur apni defense ka khayal rakhein!</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
